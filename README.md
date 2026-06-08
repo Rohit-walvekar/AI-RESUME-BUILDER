@@ -15,7 +15,7 @@ Resumify is a modern AI-powered Resume Builder that helps users create professio
 * Fast and Interactive User Experience
 * Secure Environment Variable Management
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 
