@@ -1,28 +1,25 @@
 # Resumify - AI Resume Builder
 
-## 🚀 Overview
+## Overview
 
 Resumify is a modern AI-powered Resume Builder that helps users create professional and ATS-friendly resumes effortlessly. The platform enables users to enter their details, select resume templates, generate AI-assisted content, and download polished resumes in a user-friendly interface.
 
-## ✨ Features
+## Features
 
-* 🔐 User Authentication (Login & Signup)
-* 🤖 AI-Powered Resume Content Generation
-* 📝 Dynamic Resume Creation
-* 🎨 Multiple Resume Templates
-* 📄 Resume Preview and Download
-* 📱 Responsive User Interface
-* ⚡ Fast and Interactive User Experience
-* ☁️ Secure Environment Variable Management
+* User Authentication (Login & Signup)
+* AI-Powered Resume Content Generation
+* Dynamic Resume Creation
+* Multiple Resume Templates
+* Resume Preview and Download
+* Responsive User Interface
+* Fast and Interactive User Experience
+* Secure Environment Variable Management
 
 ## 🛠️ Tech Stack
 
 ### Frontend
 
 * React.js
-* JavaScript (ES6+)
-* HTML5
-* CSS3
 * Tailwind CSS
 * GSAP Animations
 
@@ -38,13 +35,14 @@ Resumify is a modern AI-powered Resume Builder that helps users create professio
 ### AI Integration
 
 * OpenAI API
+* imageKit API
 
 ### Other Tools
 
 * Git & GitHub
 * REST APIs
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 AI-RESUME-BUILDER/
@@ -65,7 +63,7 @@ AI-RESUME-BUILDER/
 └── package.json
 ```
 
-## ⚙️ Installation
+## Installation
 
 ### Clone Repository
 
@@ -116,7 +114,7 @@ cd client
 npm run dev
 ```
 
-## 🎯 Future Enhancements
+## Future Enhancements
 
 * Resume Score Analyzer
 * ATS Compatibility Checker
@@ -125,16 +123,13 @@ npm run dev
 * Resume Sharing via Public Link
 * Multiple Export Formats
 
-## 👨‍💻 Author
+## Author
 
 **Rohit Walvekar**
 
 BCA Student | MERN Stack Developer | AI Enthusiast
 
 * GitHub: https://github.com/Rohit-walvekar
-* LinkedIn: Add your LinkedIn profile link here
+* LinkedIn: www.linkedin.com/in/rohit-walvekar
 
-## 📜 License
 
-This project is developed for educational and portfolio purposes.
-Feel free to fork, learn from, and improve the project.
